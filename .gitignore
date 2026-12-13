@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/README.md
+!/LICENSE-theme.txt
+!/requirements.txt
+!/scripts/
+/scripts/*
+!/scripts/*.R
+!/scripts/*.py
